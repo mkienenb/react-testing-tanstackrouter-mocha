@@ -1,0 +1,28 @@
+{
+  "name": "test-react",
+  "private": true,
+  "dependencies": {
+    "@tanstack/react-router": "1.163.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.2",
+    "@testing-library/user-event": "14.6.1",
+    "@types/chai": "5.2.3",
+    "@types/mocha": "10.0.6",
+    "@types/node": "20.11.30",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "chai": "4.3.10",
+    "global-jsdom": "26.0.0",
+    "jsdom": "26.1.0",
+    "mocha": "10.4.0",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && mocha --require global-jsdom/register \"dist/**/*.spec.js\""
+  }
+}

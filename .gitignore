@@ -1,0 +1,5 @@
+/dist/app/router.js
+/dist/test/Home.spec.js
+/dist/test/renderWithRouter.js
+/dist/test/setup.js
+/node_modules/
