@@ -1,14 +1,13 @@
-import React from 'react'
-import {act, render} from '@testing-library/react'
+import {render, act} from '@testing-library/react'
 import { RouterProvider } from '@tanstack/react-router'
-import { createAppRouter } from '../app/router'
+import { createAppRouter } from '../app/router.js'
 
 export async function renderWithRouter(initialPath: string = '/') {
     const router = createAppRouter(initialPath)
 
-    console.log('before mount')
-    console.log('matches:', router.state.matches)
-    console.log('location:', router.state.location)
+    // console.log('before mount')
+    // console.log('matches:', router.state.matches)
+    // console.log('location:', router.state.location)
 
 
     console.log('Object.keys(router)')

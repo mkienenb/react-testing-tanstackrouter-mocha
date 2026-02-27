@@ -1,17 +1,13 @@
 {
+  "extends": "./tsconfig.json",
   "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "NodeNext",
     "target": "ES2022",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "module": "CommonJS",
-    "moduleResolution": "node16",
-    "jsx": "react-jsx",
-    "strict": true,
-    "strictNullChecks": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "rootDir": "src",
     "outDir": "dist",
-    "types": ["node", "mocha"]
+    "declaration": false,
+    "allowImportingTsExtensions": true,
+    "sourceMap": true
   },
   "include": ["src"]
 }
