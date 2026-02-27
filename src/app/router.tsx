@@ -46,7 +46,7 @@ export function createAppRouter(initialPath: string = '/') {
     })
 }
 
-// REQUIRED for TanStack Router v1
+// REQUIRED for TanStack Router v1 typing
 declare module '@tanstack/react-router' {
     interface Register {
         router: ReturnType<typeof createAppRouter>

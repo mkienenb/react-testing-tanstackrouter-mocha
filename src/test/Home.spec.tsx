@@ -17,7 +17,9 @@ describe('Routing', () => {
 
         // Verify we start on Home
         console.warn("expect(screen.getByText('Home')).to.exist")
-        expect(screen.getByText('Home')).to.exist
+        expect(await screen.findByText('Home')).to.exist
+
+        screen.debug()
 
         // Click link
         await user.click(screen.getByText('Go to About'))
