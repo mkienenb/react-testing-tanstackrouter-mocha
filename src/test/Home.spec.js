@@ -1,11 +1,10 @@
-import { describe, it } from 'mocha'
-import { expect } from 'chai'
-import { render, screen } from '@testing-library/react'
-import { userEvent } from '@testing-library/user-event'
-import { renderWithRouter } from './renderWithRouter.js'
+const { describe, it } = require('mocha')
+const { expect } = require('chai')
+const { render, screen } = require('@testing-library/react')
+const userEvent = require('@testing-library/user-event').default
+const { renderWithRouter } = require('./renderWithRouter')
 
 describe('Routing', () => {
-
     it('navigates when link is clicked', async () => {
         console.warn("userEvent.setup()")
         const user = userEvent.setup()
@@ -16,7 +15,7 @@ describe('Routing', () => {
         screen.debug()
 
         // Verify we start on Home
-        console.warn("expect(screen.getByText('Home')).to.exist")
+        console.warn("expect(screen.findByText('Home')).to.exist")
         expect(await screen.findByText('Home')).to.exist
 
         screen.debug()
@@ -27,5 +26,4 @@ describe('Routing', () => {
         // Verify navigation occurred
         expect(await screen.findByText('About')).to.exist
     })
-
 })
