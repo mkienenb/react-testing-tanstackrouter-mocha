@@ -12,6 +12,7 @@
     "@testing-library/react": "16.3.2",
     "@testing-library/user-event": "14.6.1",
     "@types/chai": "5.2.3",
+    "@types/jsdom": "^28.0.0",
     "@types/mocha": "10.0.6",
     "@types/node": "20.11.30",
     "@types/react": "19",
@@ -26,6 +27,6 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "test": "tsc -p . && mocha --require global-jsdom/register \"dist/**/*.spec.js\"",
-    "test:mocha": "npm run build && mocha --require global-jsdom/register \"dist/**/*.spec.js\""
+    "test:mocha": "npm run build && mocha --require dist/test/setup.js \"dist/**/*.spec.js\""
   }
 }
