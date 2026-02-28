@@ -3,7 +3,8 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
-    "test:mocha": "mocha --require global-jsdom/register \"src/**/*.spec.js\""
+    "test:mocha": "mocha --require global-jsdom/register \"src/**/*.spec.js\"",
+    "test:mocha-fixed": "NODE_ENV=test mocha --require global-jsdom/register \"src/**/*.spec.js\""
   },
   "dependencies": {
     "@tanstack/react-router": "1.163.2",
