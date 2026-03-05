@@ -1,5 +1,7 @@
 {
   "name": "react-test-tanstack-mocha",
+  "description": "Example project to test tanstack-router in react-testing-library in the mocha environment ",
+  "license": "MIT",
   "private": true,
   "type": "commonjs",
   "scripts": {
